@@ -11,7 +11,7 @@ msc.type: authoredcontent
 ---
 Custom Formatting Based Upon Data (VB)
 ====================
-by [Scott Mitchell](https://twitter.com/ScottOnWriting)
+by [Scott Mitchell](https://x.com/ScottOnWriting)
 
 [Download Sample App](http://download.microsoft.com/download/5/7/0/57084608-dfb3-4781-991c-407d086e2adc/ASPNET_Data_Tutorial_11_VB.exe) or [Download PDF](custom-formatting-based-upon-data-vb/_static/datatutorial11vb1.pdf)
 

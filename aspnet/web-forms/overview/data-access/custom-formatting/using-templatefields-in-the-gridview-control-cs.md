@@ -11,7 +11,7 @@ msc.type: authoredcontent
 ---
 Using TemplateFields in the GridView Control (C#)
 ====================
-by [Scott Mitchell](https://twitter.com/ScottOnWriting)
+by [Scott Mitchell](https://x.com/ScottOnWriting)
 
 [Download Sample App](http://download.microsoft.com/download/9/6/9/969e5c94-dfb6-4e47-9570-d6d9e704c3c1/ASPNET_Data_Tutorial_12_CS.exe) or [Download PDF](using-templatefields-in-the-gridview-control-cs/_static/datatutorial12cs1.pdf)
 

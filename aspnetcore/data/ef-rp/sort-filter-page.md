@@ -14,7 +14,7 @@ uid: data/ef-rp/sort-filter-page
 
 ::: moniker range=">= aspnetcore-2.1"
 
-By [Tom Dykstra](https://github.com/tdykstra), [Rick Anderson](https://twitter.com/RickAndMSFT), and [Jon P Smith](https://twitter.com/thereformedprog)
+By [Tom Dykstra](https://github.com/tdykstra), [Rick Anderson](https://x.com/RickAndMSFT), and [Jon P Smith](https://x.com/thereformedprog)
 
 [!INCLUDE [about the series](~/includes/RP-EF/intro.md)]
 

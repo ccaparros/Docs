@@ -11,7 +11,7 @@ msc.type: authoredcontent
 ---
 Assigning Roles to Users (C#)
 ====================
-by [Scott Mitchell](https://twitter.com/ScottOnWriting)
+by [Scott Mitchell](https://x.com/ScottOnWriting)
 
 [Download Code](http://download.microsoft.com/download/6/0/3/6032582f-360d-4739-b935-38721fdb86ea/CS.10.zip) or [Download PDF](http://download.microsoft.com/download/6/0/3/6032582f-360d-4739-b935-38721fdb86ea/aspnet_tutorial10_AssigningRoles_cs.pdf)
 

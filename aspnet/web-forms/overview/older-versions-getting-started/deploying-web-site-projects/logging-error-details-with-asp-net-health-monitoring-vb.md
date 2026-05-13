@@ -11,7 +11,7 @@ msc.type: authoredcontent
 ---
 Logging Error Details with ASP.NET Health Monitoring (VB)
 ====================
-by [Scott Mitchell](https://twitter.com/ScottOnWriting)
+by [Scott Mitchell](https://x.com/ScottOnWriting)
 
 [Download Code](http://download.microsoft.com/download/1/0/C/10CC829F-A808-4302-97D3-59989B8F9C01/ASPNET_Hosting_Tutorial_13_VB.zip) or [Download PDF](http://download.microsoft.com/download/5/C/5/5C57DB8C-5DEA-4B3A-92CA-4405544D313B/aspnet_tutorial13_HealthMonitoring_vb.pdf)
 

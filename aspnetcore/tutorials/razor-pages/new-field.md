@@ -9,7 +9,7 @@ uid: tutorials/razor-pages/new-field
 ---
 # Add a new field to a Razor Page in ASP.NET Core
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT)
+By [Rick Anderson](https://x.com/RickAndMSFT)
 
 [!INCLUDE[](~/includes/rp/download.md)]
 

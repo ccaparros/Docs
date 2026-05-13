@@ -14,7 +14,7 @@ uid: data/ef-rp/intro
 
 ::: moniker range=">= aspnetcore-2.1"
 
-By [Tom Dykstra](https://github.com/tdykstra) and [Rick Anderson](https://twitter.com/RickAndMSFT)
+By [Tom Dykstra](https://github.com/tdykstra) and [Rick Anderson](https://x.com/RickAndMSFT)
 
 The Contoso University sample web app demonstrates how to create an ASP.NET Core Razor Pages app using Entity Framework (EF) Core.
 

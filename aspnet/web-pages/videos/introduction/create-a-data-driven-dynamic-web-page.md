@@ -11,7 +11,7 @@ msc.type: video
 ---
 Create a Data-Driven Dynamic Web Page
 ====================
-by [Advaiya](https://twitter.com/Advaiyasolns)
+by [Advaiya](https://x.com/Advaiyasolns)
 
 Part 5 is all about data, where you'll learn how to use a database in your web page, and make it more dynamic.
 

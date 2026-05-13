@@ -9,7 +9,7 @@ uid: client-side/libman/index
 ---
 # Client-side library acquisition in ASP.NET Core with LibMan
 
-By [Scott Addie](https://twitter.com/Scott_Addie)
+By [Scott Addie](https://x.com/Scott_Addie)
 
 Library Manager (LibMan) is a lightweight, client-side library acquisition tool. LibMan downloads popular libraries and frameworks from the file system or from a [content delivery network (CDN)](https://wikipedia.org/wiki/Content_delivery_network). The supported CDNs include [CDNJS](https://cdnjs.com/) and [unpkg](https://unpkg.com/#/). The selected library files are fetched and placed in the appropriate location within the ASP.NET Core project.
 

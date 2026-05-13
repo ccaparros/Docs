@@ -9,7 +9,7 @@ uid: security/cookie-sharing
 ---
 # Share cookies among apps with ASP.NET and ASP.NET Core
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT) and [Luke Latham](https://github.com/guardrex)
+By [Rick Anderson](https://x.com/RickAndMSFT) and [Luke Latham](https://github.com/guardrex)
 
 Websites often consist of individual web apps working together. To provide a single sign-on (SSO) experience, web apps within a site must share authentication cookies. To support this scenario, the data protection stack allows sharing Katana cookie authentication and ASP.NET Core cookie authentication tickets.
 

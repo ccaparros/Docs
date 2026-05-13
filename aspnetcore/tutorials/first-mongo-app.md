@@ -9,7 +9,7 @@ uid: tutorials/first-mongo-app
 ---
 # Create a web API with ASP.NET Core and MongoDB
 
-By [Pratik Khandelwal](https://twitter.com/K2Prk) and [Scott Addie](https://twitter.com/Scott_Addie)
+By [Pratik Khandelwal](https://x.com/K2Prk) and [Scott Addie](https://x.com/Scott_Addie)
 
 This tutorial creates a web API that performs Create, Read, Update, and Delete (CRUD) operations on a [MongoDB](https://www.mongodb.com/what-is-mongodb) NoSQL database.
 

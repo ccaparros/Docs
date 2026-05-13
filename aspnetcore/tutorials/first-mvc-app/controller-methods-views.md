@@ -9,7 +9,7 @@ uid: tutorials/first-mvc-app/controller-methods-views
 
 # Controller methods and views in ASP.NET Core
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT)
+By [Rick Anderson](https://x.com/RickAndMSFT)
 
 We have a good start to the movie app, but the presentation isn't ideal, for example, **ReleaseDate** should be two words.
 

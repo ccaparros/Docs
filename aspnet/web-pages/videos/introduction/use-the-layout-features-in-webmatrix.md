@@ -11,7 +11,7 @@ msc.type: video
 ---
 Use the Layout Features in WebMatrix
 ====================
-by [Advaiya](https://twitter.com/Advaiyasolns)
+by [Advaiya](https://x.com/Advaiyasolns)
 
 Part 4 teaches you layout and how you can use layout in WebMatrix for common code across your pages.
 

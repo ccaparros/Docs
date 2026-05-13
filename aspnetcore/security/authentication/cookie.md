@@ -8,7 +8,7 @@ uid: security/authentication/cookie
 ---
 # Use cookie authentication without ASP.NET Core Identity
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT) and [Luke Latham](https://github.com/guardrex)
+By [Rick Anderson](https://x.com/RickAndMSFT) and [Luke Latham](https://github.com/guardrex)
 
 As you've seen in the earlier authentication topics, [ASP.NET Core Identity](xref:security/authentication/identity) is a complete, full-featured authentication provider for creating and maintaining logins. However, you may want to use your own custom authentication logic with cookie-based authentication at times. You can use cookie-based authentication as a standalone authentication provider without ASP.NET Core Identity.
 

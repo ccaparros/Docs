@@ -10,7 +10,7 @@ uid: mvc/views/view-compilation
 ---
 # Razor file compilation in ASP.NET Core
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT)
+By [Rick Anderson](https://x.com/RickAndMSFT)
 
 ::: moniker range="= aspnetcore-1.1"
 

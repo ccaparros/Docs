@@ -9,7 +9,7 @@ uid: client-side/libman/libman-vs
 ---
 # Use LibMan with ASP.NET Core in Visual Studio
 
-By [Scott Addie](https://twitter.com/Scott_Addie)
+By [Scott Addie](https://x.com/Scott_Addie)
 
 Visual Studio has built-in support for [LibMan](xref:client-side/libman/index) in ASP.NET Core projects, including:
 

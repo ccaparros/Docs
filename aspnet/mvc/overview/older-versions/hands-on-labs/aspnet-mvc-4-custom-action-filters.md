@@ -11,7 +11,7 @@ msc.type: authoredcontent
 ---
 # ASP.NET MVC 4 Custom Action Filters
 
-By [Web Camps Team](https://twitter.com/webcamps)
+By [Web Camps Team](https://x.com/webcamps)
 
 [Download Web Camps Training Kit](https://aka.ms/webcamps-training-kit)
 

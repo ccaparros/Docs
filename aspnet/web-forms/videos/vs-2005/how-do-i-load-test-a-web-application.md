@@ -11,7 +11,7 @@ msc.type: video
 ---
 [How Do I:] Load Test a Web Application?
 ====================
-by [Chris Menegay](https://twitter.com/CMenegay)
+by [Chris Menegay](https://x.com/CMenegay)
 
 This video walks you through the process of recording a Web Test and then replaying it as a Load Test that simulates multiple users. We see how Visual Studio Team System allows you to set warning and critical thresholds of server resources utilization, which defines whether the Web application passes or fails the load test.
 

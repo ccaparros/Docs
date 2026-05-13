@@ -11,7 +11,7 @@ msc.type: authoredcontent
 ---
 # What's New in ASP.NET MVC 4
 
-By [Web Camps Team](https://twitter.com/webcamps)
+By [Web Camps Team](https://x.com/webcamps)
 
 [Download Web Camps Training Kit](https://aka.ms/webcamps-training-kit)
 

@@ -8,7 +8,7 @@ uid: performance/caching/response
 ---
 # Response caching in ASP.NET Core
 
-By [John Luo](https://github.com/JunTaoLuo), [Rick Anderson](https://twitter.com/RickAndMSFT), [Steve Smith](https://ardalis.com/), and [Luke Latham](https://github.com/guardrex)
+By [John Luo](https://github.com/JunTaoLuo), [Rick Anderson](https://x.com/RickAndMSFT), [Steve Smith](https://ardalis.com/), and [Luke Latham](https://github.com/guardrex)
 
 > [!NOTE]
 > Response caching in Razor Pages is available in ASP.NET Core 2.1 or later.

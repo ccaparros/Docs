@@ -9,7 +9,7 @@ uid: fundamentals/middleware/index
 ---
 # ASP.NET Core Middleware
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT) and [Steve Smith](https://ardalis.com/)
+By [Rick Anderson](https://x.com/RickAndMSFT) and [Steve Smith](https://ardalis.com/)
 
 Middleware is software that's assembled into an app pipeline to handle requests and responses. Each component:
 

@@ -11,11 +11,11 @@ msc.type: authoredcontent
 ---
 Create a secure ASP.NET MVC 5 web app with log in, email confirmation and password reset (C#)
 ====================
-by [Rick Anderson]((https://twitter.com/RickAndMSFT))
+by [Rick Anderson]((https://x.com/RickAndMSFT))
 
 > This tutorial shows you how to build an ASP.NET MVC 5 web app with email confirmation and password reset using the ASP.NET Identity membership system. You can download the completed application [here](https://code.msdn.microsoft.com/MVC-5-with-2FA-email-8f26d952). The download contains debugging helpers that let you test email confirmation and SMS without setting up an email or SMS provider.
 > 
-> This tutorial was written by [Rick Anderson](https://blogs.msdn.com/rickAndy) ( Twitter: [@RickAndMSFT](https://twitter.com/RickAndMSFT) ).
+> This tutorial was written by [Rick Anderson](https://blogs.msdn.com/rickAndy) ( Twitter: [@RickAndMSFT](https://x.com/RickAndMSFT) ).
 
 
 <a id="createMvc"></a>

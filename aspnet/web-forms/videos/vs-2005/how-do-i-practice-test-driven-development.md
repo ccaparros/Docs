@@ -11,7 +11,7 @@ msc.type: video
 ---
 [How Do I:] Practice Test-Driven Development?
 ====================
-by [Chris Menegay](https://twitter.com/CMenegay)
+by [Chris Menegay](https://x.com/CMenegay)
 
 Visual Studio Team System provides the tools necessary to practice Test-Driven Development, and this video we learn how Team System's testing functionality allows you to go from code to test and from test to code. We see how you may write a test and then use Visual Studio Team System to generate the target code, which adheres to the TDD ideology of writing the test first and the code second.
 

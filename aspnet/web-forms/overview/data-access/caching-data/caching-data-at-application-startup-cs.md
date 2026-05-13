@@ -11,7 +11,7 @@ msc.type: authoredcontent
 ---
 Caching Data at Application Startup (C#)
 ====================
-by [Scott Mitchell](https://twitter.com/ScottOnWriting)
+by [Scott Mitchell](https://x.com/ScottOnWriting)
 
 [Download PDF](caching-data-at-application-startup-cs/_static/datatutorial60cs1.pdf)
 

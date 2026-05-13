@@ -11,7 +11,7 @@ msc.type: video
 ---
 [How Do I:] Precompile an ASP.NET Website
 ====================
-by [Chris Pels](https://twitter.com/chrispels)
+by [Chris Pels](https://x.com/chrispels)
 
 Chris Pels shows how to precompile an ASP.NET website, which increases first-run performance and strengthens application security.
 

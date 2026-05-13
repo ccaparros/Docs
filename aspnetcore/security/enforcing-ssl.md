@@ -9,7 +9,7 @@ uid: security/enforcing-ssl
 ---
 # Enforce HTTPS in ASP.NET Core
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT)
+By [Rick Anderson](https://x.com/RickAndMSFT)
 
 This document shows how to:
 

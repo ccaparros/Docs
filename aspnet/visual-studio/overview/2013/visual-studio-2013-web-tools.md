@@ -11,7 +11,7 @@ msc.type: authoredcontent
 ---
 Hands On Lab: Visual Studio 2013 Web Tools
 ====================
-by [Web Camps Team](https://twitter.com/webcamps)
+by [Web Camps Team](https://x.com/webcamps)
 
 [Download Web Camps Training Kit](http://aka.ms/webcamps-training-kit)
 

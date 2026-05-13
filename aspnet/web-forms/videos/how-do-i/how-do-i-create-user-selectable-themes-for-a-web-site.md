@@ -11,7 +11,7 @@ msc.type: video
 ---
 [How Do I:] Create User Selectable Themes for a Web Site
 ====================
-by [Chris Pels](https://twitter.com/chrispels)
+by [Chris Pels](https://x.com/chrispels)
 
 In this video Chris Pels will show how to create multiple themes for a web site and then allow the user to select which theme is applied to the site. See how to create a simple user interface that allows the user to select each of the themes with a user control. In addition, learn how to set a theme for a content page from a user control on a master page.
 

@@ -9,7 +9,7 @@ uid: host-and-deploy/linux-nginx
 ---
 # Host ASP.NET Core on Linux with Nginx
 
-By [Sourabh Shirhatti](https://twitter.com/sshirhatti)
+By [Sourabh Shirhatti](https://x.com/sshirhatti)
 
 This guide explains setting up a production-ready ASP.NET Core environment on an Ubuntu 16.04 server. These instructions likely work with newer versions of Ubuntu, but the instructions haven't been tested with newer versions.
 

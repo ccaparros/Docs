@@ -10,7 +10,7 @@ uid: signalr/hubcontext
 ---
 # Send messages from outside a hub
 
-By [Mikael Mengistu](https://twitter.com/MikaelM_12)
+By [Mikael Mengistu](https://x.com/MikaelM_12)
 
 The SignalR hub is the core abstraction for sending messages to clients connected to the SignalR server. It's also possible to send messages from other places in your app using the `IHubContext` service. This article explains how to access a SignalR `IHubContext` to send notifications to clients from outside a hub.
 

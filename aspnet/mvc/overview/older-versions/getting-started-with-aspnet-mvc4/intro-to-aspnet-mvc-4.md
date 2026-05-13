@@ -11,7 +11,7 @@ msc.type: authoredcontent
 ---
 Intro to ASP.NET MVC 4
 ====================
-by [Rick Anderson]((https://twitter.com/RickAndMSFT))
+by [Rick Anderson]((https://x.com/RickAndMSFT))
 
 > An updated version if this tutorial is available [here](../../getting-started/introduction/getting-started.md) using [Visual Studio 2013](https://my.visualstudio.com/Downloads?q=visual%20studio%202013). The new tutorial uses ASP.NET MVC 5, which provides many improvements over this tutorial.
 >
@@ -28,7 +28,7 @@ by [Rick Anderson]((https://twitter.com/RickAndMSFT))
 >
 > In the tutorial you run the application in Visual Studio. You can also make the application available over the Internet by deploying it to a hosting provider. Microsoft offers free web hosting for up to 10 web sites in a [free Windows Azure trial account](https://www.windowsazure.com/pricing/free-trial/?WT.mc_id=A443DD604). For information about how to deploy a Visual Studio web project to a Windows Azure Web Site, see [Create and deploy an ASP.NET web site and SQL Database with Visual Studio](https://docs.microsoft.com/dotnet/azure/). That tutorial also shows how to use Entity Framework Code First Migrations to deploy your SQL Server database to Windows Azure SQL Database (formerly SQL Azure).
 >
-> This tutorial was written by Rick Anderson ( [@RickAndMSFT](https://twitter.com/#!/RickAndMSFT) ).
+> This tutorial was written by Rick Anderson ( [@RickAndMSFT](https://x.com/#!/RickAndMSFT) ).
 
 
 ## What You'll Build

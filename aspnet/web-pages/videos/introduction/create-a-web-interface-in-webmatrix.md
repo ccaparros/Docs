@@ -11,7 +11,7 @@ msc.type: video
 ---
 Create a Web Interface in WebMatrix
 ====================
-by [Advaiya](https://twitter.com/Advaiyasolns)
+by [Advaiya](https://x.com/Advaiyasolns)
 
 Part 6 shows you how to build a page that allows your users to add data to your database, so your site can render it.
 

@@ -11,7 +11,7 @@ msc.type: video
 ---
 Create a Website Using WebMatrix
 ====================
-by [Advaiya](https://twitter.com/Advaiyasolns)
+by [Advaiya](https://x.com/Advaiyasolns)
 
 Part 2 teaches you how to create your first Web Page using WebMatrix.
 

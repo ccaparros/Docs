@@ -11,7 +11,7 @@ msc.type: video
 ---
 [How Do I:] Use Generic Tests?
 ====================
-by [Chris Menegay](https://twitter.com/CMenegay)
+by [Chris Menegay](https://x.com/CMenegay)
 
 A generic test is an existing program that is wrapped and made available as a test in Visual Studio Team System. In this video we see a demonstration of how a wrapped shell program accepts an input value from our test environment and how the program's output value is used to determine whether the test passed or failed.
 

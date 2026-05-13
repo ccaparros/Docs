@@ -10,7 +10,7 @@ msc.type: authoredcontent
 ---
 Call a Web API From a .NET Client (C#)
 ====================
-by [Mike Wasson](https://github.com/MikeWasson) and [Rick Anderson](https://twitter.com/RickAndMSFT)
+by [Mike Wasson](https://github.com/MikeWasson) and [Rick Anderson](https://x.com/RickAndMSFT)
 
 [Download Completed Project](https://github.com/aspnet/Docs/tree/master/aspnet/web-api/overview/advanced/calling-a-web-api-from-a-net-client/sample). [Download instructions](/aspnet/core/tutorials/#how-to-download-a-sample). 
 

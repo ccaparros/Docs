@@ -9,7 +9,7 @@ uid: security/ip-safelist
 ---
 # Client IP safelist for ASP.NET Core
 
-By [Damien Bowden](https://twitter.com/damien_bod) and [Tom Dykstra](https://github.com/tdykstra)
+By [Damien Bowden](https://x.com/damien_bod) and [Tom Dykstra](https://github.com/tdykstra)
  
 This article shows three ways to implement an IP safelist (also known as a whitelist) in an ASP.NET Core app. You can use:
 

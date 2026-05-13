@@ -9,7 +9,7 @@ uid: tutorials/first-mvc-app/validation
 
 # Add validation to an ASP.NET Core MVC app
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT)
+By [Rick Anderson](https://x.com/RickAndMSFT)
 
 In this section:
 

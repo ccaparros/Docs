@@ -8,7 +8,7 @@ uid: tutorials/razor-pages/da1
 ---
 # Update the generated pages in an ASP.NET Core app
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT)
+By [Rick Anderson](https://x.com/RickAndMSFT)
 
 The scaffolded movie app has a good start, but the presentation isn't ideal. **ReleaseDate** should be **Release Date** (two words).
 

@@ -9,7 +9,7 @@ uid: mvc/views/tag-helpers/intro
 ---
 # Tag Helpers in ASP.NET Core
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT)
+By [Rick Anderson](https://x.com/RickAndMSFT)
 
 ## What are Tag Helpers?
 

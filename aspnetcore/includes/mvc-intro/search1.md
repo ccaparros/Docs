@@ -1,6 +1,6 @@
 # Add search to an ASP.NET Core MVC app
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT)
+By [Rick Anderson](https://x.com/RickAndMSFT)
 
 In this section you add search capability to the `Index` action method that lets you search movies by *genre* or *name*.
 

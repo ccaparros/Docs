@@ -8,7 +8,7 @@ uid: tutorials/first-mvc-app/start-mvc
 ---
 # Get started with ASP.NET Core MVC
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT)
+By [Rick Anderson](https://x.com/RickAndMSFT)
 
 [!INCLUDE [consider RP](~/includes/razor.md)]
 

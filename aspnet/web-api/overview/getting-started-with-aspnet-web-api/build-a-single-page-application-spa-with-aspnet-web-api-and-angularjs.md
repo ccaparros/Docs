@@ -11,7 +11,7 @@ msc.type: authoredcontent
 ---
 Hands On Lab: Build a Single Page Application (SPA) with ASP.NET Web API and Angular.js
 ====================
-by [Web Camps Team](https://twitter.com/webcamps)
+by [Web Camps Team](https://x.com/webcamps)
 
 [Download Web Camps Training Kit](http://aka.ms/webcamps-training-kit)
 

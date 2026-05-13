@@ -14,7 +14,7 @@ uid: data/ef-rp/complex-data-model
 
 ::: moniker range=">= aspnetcore-2.1"
 
-By [Tom Dykstra](https://github.com/tdykstra) and [Rick Anderson](https://twitter.com/RickAndMSFT)
+By [Tom Dykstra](https://github.com/tdykstra) and [Rick Anderson](https://x.com/RickAndMSFT)
 
 [!INCLUDE [about the series](~/includes/RP-EF/intro.md)]
 

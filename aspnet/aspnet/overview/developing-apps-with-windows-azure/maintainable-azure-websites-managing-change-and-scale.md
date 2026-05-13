@@ -11,7 +11,7 @@ msc.type: authoredcontent
 ---
 Hands on Lab: Maintainable Azure Websites: Managing Change and Scale
 ====================
-by [Web Camps Team](https://twitter.com/webcamps)
+by [Web Camps Team](https://x.com/webcamps)
 
 [Download Web Camps Training Kit](http://aka.ms/webcamps-training-kit)
 

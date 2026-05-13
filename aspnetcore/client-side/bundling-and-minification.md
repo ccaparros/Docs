@@ -9,7 +9,7 @@ uid: client-side/bundling-and-minification
 ---
 # Bundle and minify static assets in ASP.NET Core
 
-By [Scott Addie](https://twitter.com/Scott_Addie) and [David Pine](https://twitter.com/davidpine7)
+By [Scott Addie](https://x.com/Scott_Addie) and [David Pine](https://x.com/davidpine7)
 
 This article explains the benefits of applying bundling and minification, including how these features can be used with ASP.NET Core web apps.
 

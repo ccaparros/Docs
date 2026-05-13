@@ -10,7 +10,7 @@ uid: security/authorization/secure-data
 
 # Create an ASP.NET Core app with user data protected by authorization
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT) and [Joe Audette](https://twitter.com/joeaudette)
+By [Rick Anderson](https://x.com/RickAndMSFT) and [Joe Audette](https://x.com/joeaudette)
 
 ::: moniker range="<= aspnetcore-1.1"
 

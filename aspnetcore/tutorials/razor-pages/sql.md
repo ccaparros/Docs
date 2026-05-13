@@ -8,7 +8,7 @@ uid: tutorials/razor-pages/sql
 ---
 # Work with a database and ASP.NET Core
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT) and [Joe Audette](https://twitter.com/joeaudette)
+By [Rick Anderson](https://x.com/RickAndMSFT) and [Joe Audette](https://x.com/joeaudette)
 
 [!INCLUDE[](~/includes/rp/download.md)]
 

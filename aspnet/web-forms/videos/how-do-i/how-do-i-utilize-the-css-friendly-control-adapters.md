@@ -11,7 +11,7 @@ msc.type: video
 ---
 [How Do I:] Utilize the CSS Friendly Control Adapters?
 ====================
-by [Chris Pels](https://twitter.com/chrispels)
+by [Chris Pels](https://x.com/chrispels)
 
 The CSS Friendly Control Adapters allow you to alter the HTML that is rendered by a standard ASP.NET 2.0 server control. In this video we learn that the standard ASP.NET Menu control renders an HTML `<table>` element, but with the CSS Friendly Control Adapters the same control will render an HTML `<ul>` list element, improving the menu's accessibility and presentation. 
 

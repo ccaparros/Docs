@@ -9,7 +9,7 @@ uid: security/authentication/azure-ad-b2c-webapi
 ---
 # Authentication in web APIs with Azure Active Directory B2C in ASP.NET Core
 
-By [Cam Soper](https://twitter.com/camsoper)
+By [Cam Soper](https://x.com/camsoper)
 
 [Azure Active Directory B2C](/azure/active-directory-b2c/active-directory-b2c-overview) (Azure AD B2C) is a cloud identity management solution for web and mobile apps. The service provides authentication for apps hosted in the cloud and on-premises. Authentication types include individual accounts, social network accounts, and federated enterprise accounts. Azure AD B2C also provides multi-factor authentication with minimal configuration.
 
