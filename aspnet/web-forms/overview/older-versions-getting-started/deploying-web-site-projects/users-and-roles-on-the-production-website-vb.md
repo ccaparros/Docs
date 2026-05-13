@@ -11,7 +11,7 @@ msc.type: authoredcontent
 ---
 Users and Roles On The Production Website (VB)
 ====================
-by [Scott Mitchell](https://twitter.com/ScottOnWriting)
+by [Scott Mitchell](https://x.com/ScottOnWriting)
 
 [Download PDF](http://download.microsoft.com/download/5/C/5/5C57DB8C-5DEA-4B3A-92CA-4405544D313B/aspnet_tutorial16_CustomAWAT_vb.pdf)
 

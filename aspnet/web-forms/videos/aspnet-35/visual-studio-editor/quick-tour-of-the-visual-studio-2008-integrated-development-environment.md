@@ -11,7 +11,7 @@ msc.type: video
 ---
 Quick Tour of the Visual Studio 2008 Integrated Development Environment
 ====================
-by [Chris Pels](https://twitter.com/chrispels)
+by [Chris Pels](https://x.com/chrispels)
 
 Take a tour of the new features and changes to the IDE in Visual Studio 2008. See the updated web page editor, WPF form designer, CSS editor, and more.
 

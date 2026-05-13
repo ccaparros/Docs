@@ -10,7 +10,7 @@ uid: signalr/api-design
 ---
 # SignalR API design considerations
 
-By [Andrew Stanton-Nurse](https://twitter.com/anurse)
+By [Andrew Stanton-Nurse](https://x.com/anurse)
 
 This article provides guidance for building SignalR-based APIs.
 

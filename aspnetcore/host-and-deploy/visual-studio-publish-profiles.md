@@ -9,7 +9,7 @@ uid: host-and-deploy/visual-studio-publish-profiles
 ---
 # Visual Studio publish profiles for ASP.NET Core app deployment
 
-By [Sayed Ibrahim Hashimi](https://github.com/sayedihashimi) and [Rick Anderson](https://twitter.com/RickAndMSFT)
+By [Sayed Ibrahim Hashimi](https://github.com/sayedihashimi) and [Rick Anderson](https://x.com/RickAndMSFT)
 
 ::: moniker range="<= aspnetcore-1.1"
 

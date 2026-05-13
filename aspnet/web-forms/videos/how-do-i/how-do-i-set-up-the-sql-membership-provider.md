@@ -11,7 +11,7 @@ msc.type: video
 ---
 [How Do I:] Set Up the SQL Membership Provider
 ====================
-by [Patrick Hynds](https://twitter.com/patrickhynds)
+by [Patrick Hynds](https://x.com/patrickhynds)
 
 Join Patrick Hynds as he demonstrates how to set up the SQL Membership Provider to add Forms authentication to your ASP.NET 2.0 Web site. There are a few tips and tricks involved, such as using the aspnet\_regsql.exe utility, which are covered in the video.
 

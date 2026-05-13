@@ -8,7 +8,7 @@ uid: tutorials/razor-pages/search
 ---
 # Add search to ASP.NET Core Razor Pages
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT)
+By [Rick Anderson](https://x.com/RickAndMSFT)
 
 [!INCLUDE[](~/includes/rp/download.md)]
 

@@ -11,7 +11,7 @@ msc.type: content
 
 # Configuration builders for ASP.NET
 
-By [Stephen Molloy](https://github.com/StephenMolloy) and [Rick Anderson](https://twitter.com/RickAndMSFT)
+By [Stephen Molloy](https://github.com/StephenMolloy) and [Rick Anderson](https://x.com/RickAndMSFT)
 
 Configuration builders provide a modern and agile mechanism for ASP.NET apps to get configuration values from external sources.
 

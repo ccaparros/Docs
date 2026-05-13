@@ -11,7 +11,7 @@ msc.type: authoredcontent
 ---
 ASP.NET Identity Recommended Resources
 ====================
-by [Rick Anderson]((https://twitter.com/RickAndMSFT))
+by [Rick Anderson]((https://x.com/RickAndMSFT))
 
 > This topic provides links to documentation resources about how to use ASP.NET Identity.
 > 
@@ -68,7 +68,7 @@ by [Rick Anderson]((https://twitter.com/RickAndMSFT))
 ## Blog posts on Identity
 
 - [What is a SecurityStamp in ASP.NET Identity?](http://stackoverflow.com/questions/19487322/what-is-asp-net-identitys-iusersecuritystampstoretuser-interface/19505060#19505060)
-- By [John Atten](https://twitter.com/xivSolutions)
+- By [John Atten](https://x.com/xivSolutions)
 
     - [ASP.NET Identity 2.0 Extending Identity Models and Using Integer Keys Instead of Strings](http://typecastexception.com/post/2014/07/13/ASPNET-Identity-20-Extending-Identity-Models-and-Using-Integer-Keys-Instead-of-Strings.aspx)
     - [ASP.NET Identity 2.0: Customizing Users and Roles](http://typecastexception.com/post/2014/06/22/ASPNET-Identity-20-Customizing-Users-and-Roles.aspx)
@@ -80,26 +80,26 @@ by [Rick Anderson]((https://twitter.com/RickAndMSFT))
     - [Token Based Authentication using ASP.NET Web API 2, Owin middleware, and ASP.NET Identity](http://bitoftech.net/2014/06/01/token-based-authentication-asp-net-web-api-2-owin-asp-net-identity/)
     - [AngularJS Token Authentication using ASP.NET Web API 2, Owin, and Identity](http://bitoftech.net/2014/06/09/angularjs-token-authentication-using-asp-net-web-api-2-owin-asp-net-identity/)
     - [Enable OAuth Refresh Tokens in AngularJS App using ASP .NET Web API 2, and Owin – Part 3.](http://bitoftech.net/2014/07/16/enable-oauth-refresh-tokens-angularjs-app-using-asp-net-web-api-2-owin/)
-- By [Anders Abel](https://twitter.com/anders_abel)
+- By [Anders Abel](https://x.com/anders_abel)
 
     - [Understanding the Owin External Authentication Pipeline](http://coding.abel.nu/2014/06/understanding-the-owin-external-authentication-pipeline/)
     - [ASP.NET Identity and Owin Overview](http://coding.abel.nu/2014/06/asp-net-identity-and-owin-overview/)
 
-  By [K. Scott Allen](https://twitter.com/OdeToCode) on Ode to Code
+  By [K. Scott Allen](https://x.com/OdeToCode) on Ode to Code
 
     - [ASP.NET Core Identity](http://odetocode.com/blogs/scott/archive/2013/11/25/asp-net-core-identity.aspx) This blog examines the core abstractions, including IUser, IUserStore and the I\*Store interfaces.
     - [ASP.NET Identity with the Entity Framework](http://odetocode.com/blogs/scott/archive/2014/01/03/asp-net-identity-with-the-entity-framework.aspx) Individual User Accounts in MVC 5, Web API and SPA apps, connection strings and managing contexts
     - [Customization Options With ASP.NET Identity](http://odetocode.com/blogs/scott/archive/2014/01/09/customization-options-with-asp-net-identity.aspx)
     - [Implementing ASP.NET Identity](http://odetocode.com/blogs/scott/archive/2014/01/20/implementing-asp-net-identity.aspx)
 - [Benjamin Day](http://www.benday.com/about/)[Walkthrough: ASP.NET MVC Identity with Microsoft Account Authentication](http://www.benday.com/2014/02/25/walkthrough-asp-net-mvc-identity-with-microsoft-account-authentication/)
-- [Brock Allen](https://twitter.com/BrockLAllen)
+- [Brock Allen](https://x.com/BrockLAllen)
 
     - [A primer on external login providers (social logins) with OWIN/Katana authentication middleware](http://brockallen.com/2014/01/09/a-primer-on-external-login-providers-social-logins-with-owinkatana-authentication-middleware/)
     - [Introducing IdentityReboot](http://brockallen.com/2014/02/11/introducing-identityreboot/): a set of extensions to ASP.NET Identity that implement the major missing features I've complained about.
-- [Pranav Rastogi](https://twitter.com/rustd)
+- [Pranav Rastogi](https://x.com/rustd)
 
     - [Get more information from Social providers](https://blogs.msdn.com/b/webdev/archive/2013/10/16/get-more-information-from-social-providers-used-in-the-vs-2013-project-templates.aspx)
-- [@beabigrockstar](https://twitter.com/beabigrockstar) (Jerrie Pelser)
+- [@beabigrockstar](https://x.com/beabigrockstar) (Jerrie Pelser)
 
     - [2 Factor authentication](http://www.beabigrockstar.com/blog/2-factor-authentication-with-asp-net-identity-2-0-beta-1/)
     - [Using Google Authenticator with ASP.NET Identity](http://www.beabigrockstar.com/blog/using-google-authenticator-asp-net-identity/)
@@ -132,16 +132,16 @@ If you want to write your own provider, read [Overview of Custom Storage Provide
 
 - Tutorial: [Overview of Custom Storage Providers for ASP.NET Identity](../extensibility/overview-of-custom-storage-providers-for-aspnet-identity.md) by Tom FitzMacken
 - Blog: [Implementing ASP.NET Identity](http://odetocode.com/blogs/scott/archive/2014/01/20/implementing-asp-net-identity.aspx)
-- Tutorial:[Setting up the basic Identity accounts, and pointing them at an external DB](http://typecastexception.com/post/2013/10/27/Configuring-Db-Connection-and-Code-First-Migration-for-Identity-Accounts-in-ASPNET-MVC-5-and-Visual-Studio-2013.aspx). By [@xivSolutions](https://twitter.com/xivSolutions).
+- Tutorial:[Setting up the basic Identity accounts, and pointing them at an external DB](http://typecastexception.com/post/2013/10/27/Configuring-Db-Connection-and-Code-First-Migration-for-Identity-Accounts-in-ASPNET-MVC-5-and-Visual-Studio-2013.aspx). By [@xivSolutions](https://x.com/xivSolutions).
 - Tutorial[: Implementing a Custom MySQL ASP.NET Identity Storage Provider](../extensibility/implementing-a-custom-mysql-aspnet-identity-storage-provider.md)
 - [CodeFluent Entities](http://blog.codefluententities.com/2014/04/30/asp-net-identity-v2-and-codefluent-entities/) by [SoftFluent](http://www.softfluent.com/)
 - [Azure Table Storage](https://www.nuget.org/packages/accidentalfish.aspnet.identity.azure/) by James Randall.
-- Azure Table Storage: [AspNet.Identity.TableStorage](https://github.com/stuartleeks/leeksnet.AspNet.Identity.TableStorage) by [@stuartleeks](https://twitter.com/stuartleeks).
+- Azure Table Storage: [AspNet.Identity.TableStorage](https://github.com/stuartleeks/leeksnet.AspNet.Identity.TableStorage) by [@stuartleeks](https://x.com/stuartleeks).
 - [CouchDB / Cloudant by Daniel Wertheim.](https://github.com/danielwertheim/mycouch.aspnet.identity)
 - Elastic Searc[h: Elastic Identity](https://github.com/bmbsqd/elastic-identity) by Bombsquad AB.
 - [MongoDB](http://www.nuget.org/packages/MongoDB.AspNet.Identity/) by Jonathan Sheely Jonathan Sheely.
 - [NHibernate.AspNet.Identity](https://github.com/milesibastos/NHibernate.AspNet.Identity) by Antônio Milesi Bastos.
-- [RavenDB](http://www.nuget.org/packages/AspNet.Identity.RavenDB/1.0.0) by [@tourismgeek](https://twitter.com/tourismgeek).
+- [RavenDB](http://www.nuget.org/packages/AspNet.Identity.RavenDB/1.0.0) by [@tourismgeek](https://x.com/tourismgeek).
 - [RavenDB.AspNet.Identity](https://github.com/ILMServices/RavenDB.AspNet.Identity) by [ILMServices](http://www.ilmservice.com/).
 - Redis: [Redis.AspNet.Identity](https://github.com/aminjam/Redis.AspNet.Identity)
 - T4 Templates to generate EF code for a "database first" user store: [AspNet.Identity.EntityFramework](https://github.com/cbfrank/AspNet.Identity.EntityFramework)

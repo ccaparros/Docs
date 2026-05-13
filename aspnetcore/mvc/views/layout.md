@@ -8,7 +8,7 @@ uid: mvc/views/layout
 ---
 # Layout in ASP.NET Core
 
-By [Steve Smith](https://ardalis.com/) and [Dave Brock](https://twitter.com/daveabrock)
+By [Steve Smith](https://ardalis.com/) and [Dave Brock](https://x.com/daveabrock)
 
 Pages and views frequently share visual and programmatic elements. This article demonstrates how to:
 

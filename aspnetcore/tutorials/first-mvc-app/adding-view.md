@@ -9,7 +9,7 @@ uid: tutorials/first-mvc-app/adding-view
 
 # Add a view to an ASP.NET Core MVC app
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT)
+By [Rick Anderson](https://x.com/RickAndMSFT)
 
 In this section you modify the `HelloWorldController` class to use [Razor](xref:mvc/views/razor) view files to cleanly encapsulate the process of generating HTML responses to a client.
 

@@ -11,7 +11,7 @@ msc.type: video
 ---
 Creating and Using an AJAX-enabled Web Service in a Web Site
 ====================
-by [Rob Windsor](https://twitter.com/robwindsor)
+by [Rob Windsor](https://x.com/robwindsor)
 
 Visual Studio 2008 lets you create ASP.NET custom Web services that you can access from client scripts. This walkthrough will demonstrate how to create an AJAX-enabled Web service and use its methods from client script running in separate Web application.
 

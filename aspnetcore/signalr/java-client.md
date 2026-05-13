@@ -10,7 +10,7 @@ uid: signalr/java-client
 ---
 # ASP.NET Core SignalR Java client
 
-By [Mikael Mengistu](https://twitter.com/MikaelM_12)
+By [Mikael Mengistu](https://x.com/MikaelM_12)
 
 The Java client enables connecting to an ASP.NET Core SignalR server from Java code, including Android apps. Like the [JavaScript client](xref:signalr/javascript-client) and the [.NET client](xref:signalr/dotnet-client), the Java client enables you to receive and send messages to a hub in real time. The Java client is available in ASP.NET Core 2.2 and later.
 

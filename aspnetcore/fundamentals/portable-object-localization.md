@@ -8,7 +8,7 @@ uid: fundamentals/portable-object-localization
 ---
 # Configure portable object localization in ASP.NET Core
 
-By [Sébastien Ros](https://github.com/sebastienros) and [Scott Addie](https://twitter.com/Scott_Addie)
+By [Sébastien Ros](https://github.com/sebastienros) and [Scott Addie](https://x.com/Scott_Addie)
 
 This article walks through the steps for using Portable Object (PO) files in an ASP.NET Core application with the [Orchard Core](https://github.com/OrchardCMS/OrchardCore) framework.
 

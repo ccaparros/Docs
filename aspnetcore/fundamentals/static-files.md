@@ -9,7 +9,7 @@ uid: fundamentals/static-files
 ---
 # Static files in ASP.NET Core
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT) and [Scott Addie](https://twitter.com/Scott_Addie)
+By [Rick Anderson](https://x.com/RickAndMSFT) and [Scott Addie](https://x.com/Scott_Addie)
 
 Static files, such as HTML, CSS, images, and JavaScript, are assets an ASP.NET Core app serves directly to clients. Some configuration is required to enable serving of these files.
 

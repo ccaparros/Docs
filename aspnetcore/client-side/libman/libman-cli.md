@@ -9,7 +9,7 @@ uid: client-side/libman/libman-cli
 ---
 # Use the LibMan command-line interface (CLI) with ASP.NET Core
 
-By [Scott Addie](https://twitter.com/Scott_Addie)
+By [Scott Addie](https://x.com/Scott_Addie)
 
 The [LibMan](xref:client-side/libman/index) CLI is a cross-platform tool that's supported everywhere .NET Core is supported.
 

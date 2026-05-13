@@ -10,7 +10,7 @@ uid: security/authentication/2fa
 ---
 # Two-factor authentication with SMS in ASP.NET Core
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT) and [Swiss-Devs](https://github.com/Swiss-Devs)
+By [Rick Anderson](https://x.com/RickAndMSFT) and [Swiss-Devs](https://github.com/Swiss-Devs)
 
 >[!WARNING]
 > Two factor authentication (2FA) authenticator apps, using a Time-based One-time Password Algorithm (TOTP), are the industry recommended approach for 2FA. 2FA using TOTP is preferred to SMS 2FA. For more information, see [Enable QR Code generation for TOTP authenticator apps in ASP.NET Core](xref:security/authentication/identity-enable-qrcodes) for ASP.NET Core 2.0 and later.

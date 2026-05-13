@@ -12,7 +12,7 @@ msc.type: authoredcontent
 Hands On Lab: Real-Time Web Applications with SignalR
 ====================
 
-by [Web Camps Team](https://twitter.com/webcamps)
+by [Web Camps Team](https://x.com/webcamps)
 
 [!INCLUDE [Consider ASP.NET Core SignalR](~/includes/signalr/signalr-version-disambiguation.md)]
 

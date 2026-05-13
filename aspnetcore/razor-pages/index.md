@@ -9,7 +9,7 @@ uid: razor-pages/index
 ---
 # Introduction to Razor Pages in ASP.NET Core
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT) and [Ryan Nowak](https://github.com/rynowak)
+By [Rick Anderson](https://x.com/RickAndMSFT) and [Ryan Nowak](https://github.com/rynowak)
 
 Razor Pages is a new aspect of ASP.NET Core MVC that makes coding page-focused scenarios easier and more productive.
 

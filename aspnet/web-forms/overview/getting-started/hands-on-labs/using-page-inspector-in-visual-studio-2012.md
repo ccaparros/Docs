@@ -11,7 +11,7 @@ msc.type: authoredcontent
 ---
 Using Page Inspector in Visual Studio 2012
 ====================
-by [Web Camps Team](https://twitter.com/webcamps)
+by [Web Camps Team](https://x.com/webcamps)
 
 > In this Hands-on Lab, you will discover a new tool to find and fix web page issues in Visual Studio - the Page Inspector.
 > 

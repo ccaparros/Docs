@@ -9,7 +9,7 @@ uid: tutorials/get-started-with-nswag
 ---
 # Get started with NSwag and ASP.NET Core
 
-By [Christoph Nienaber](https://twitter.com/zuckerthoben), [Rico Suter](https://rsuter.com), and [Dave Brock](https://twitter.com/daveabrock)
+By [Christoph Nienaber](https://x.com/zuckerthoben), [Rico Suter](https://rsuter.com), and [Dave Brock](https://x.com/daveabrock)
 
 ::: moniker range=">= aspnetcore-2.1"
 

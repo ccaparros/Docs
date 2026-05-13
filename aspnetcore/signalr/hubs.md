@@ -11,7 +11,7 @@ uid: signalr/hubs
 
 # Use hubs in SignalR for ASP.NET Core
 
-By [Rachel Appel](https://twitter.com/rachelappel) and [Kevin Griffin](https://twitter.com/1kevgriff)
+By [Rachel Appel](https://x.com/rachelappel) and [Kevin Griffin](https://x.com/1kevgriff)
 
 [View or download sample code](https://github.com/aspnet/Docs/tree/master/aspnetcore/signalr/hubs/sample/ ) [(how to download)](xref:index#how-to-download-a-sample)
 

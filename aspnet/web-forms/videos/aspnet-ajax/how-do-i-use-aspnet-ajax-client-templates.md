@@ -11,7 +11,7 @@ msc.type: video
 ---
 How Do I: Use ASP.NET AJAX Client Templates
 ====================
-by [Rob Windsor](https://twitter.com/robwindsor)
+by [Rob Windsor](https://x.com/robwindsor)
 
 There are two key steps involved in building AJAX interactions, calling services asynchronously and updating the page with the resulting data. ASP.NET AJAX has always made the first part easy but it hasn't provided much support for the second. To address this issue, Microsoft has added client-side templates and data binding and in this video, Rob Windsor will demonstrate how to use these new features in your AJAX applications.
 

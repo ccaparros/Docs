@@ -11,7 +11,7 @@ msc.type: video
 ---
 [How Do I:] Serialize a Graph with the Entity Framework
 ====================
-by [Brian Dawson](https://twitter.com/briandawson)
+by [Brian Dawson](https://x.com/briandawson)
 
 In this introductory video Brian Dawson will show you how to serialize a Graph when developing an ASP.NET application with the ADO.NET Entity Framework.
 

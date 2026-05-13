@@ -9,7 +9,7 @@ uid: index
 ---
 # Introduction to ASP.NET Core
 
-By [Daniel Roth](https://github.com/danroth27), [Rick Anderson](https://twitter.com/RickAndMSFT), and [Shaun Luttin](https://twitter.com/dicshaunary)
+By [Daniel Roth](https://github.com/danroth27), [Rick Anderson](https://x.com/RickAndMSFT), and [Shaun Luttin](https://x.com/dicshaunary)
 
 ASP.NET Core is a cross-platform, high-performance, [open-source](https://github.com/aspnet/home) framework for building modern, cloud-based, Internet-connected applications. With ASP.NET Core, you can:
 

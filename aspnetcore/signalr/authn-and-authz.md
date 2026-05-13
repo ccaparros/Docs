@@ -11,7 +11,7 @@ uid: signalr/authn-and-authz
 
 # Authentication and authorization in ASP.NET Core SignalR
 
-By [Andrew Stanton-Nurse](https://twitter.com/anurse)
+By [Andrew Stanton-Nurse](https://x.com/anurse)
 
 [View or download sample code](https://github.com/aspnet/Docs/tree/master/aspnetcore/signalr/authn-and-authz/sample/) [(how to download)](xref:index#how-to-download-a-sample)
 

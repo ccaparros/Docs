@@ -8,7 +8,7 @@ uid: mvc/controllers/areas
 ---
 # Areas in ASP.NET Core
 
-By [Dhananjay Kumar](https://twitter.com/debug_mode)  and [Rick Anderson](https://twitter.com/RickAndMSFT)
+By [Dhananjay Kumar](https://x.com/debug_mode)  and [Rick Anderson](https://x.com/RickAndMSFT)
 
 Areas are an ASP.NET MVC feature used to organize related functionality into a group as a separate namespace (for routing) and folder structure (for views). Using areas creates a hierarchy for the purpose of routing by adding another route parameter, `area`, to `controller` and `action`.
 

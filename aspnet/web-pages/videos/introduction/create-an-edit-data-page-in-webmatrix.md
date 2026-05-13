@@ -11,7 +11,7 @@ msc.type: video
 ---
 Create an Edit Data Page in WebMatrix
 ====================
-by [Advaiya](https://twitter.com/Advaiyasolns)
+by [Advaiya](https://x.com/Advaiyasolns)
 
 Part 7 builds on this to show you how you can have a page to edit your database, and see the changes updated automatically.
 

@@ -8,7 +8,7 @@ uid: tutorials/dotnet-watch
 ---
 # Develop ASP.NET Core apps using a file watcher
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT) and [Victor Hurdugaci](https://twitter.com/victorhurdugaci)
+By [Rick Anderson](https://x.com/RickAndMSFT) and [Victor Hurdugaci](https://x.com/victorhurdugaci)
 
 `dotnet watch` is a tool that runs a [.NET Core CLI](/dotnet/core/tools) command when source files change. For example, a file change can trigger compilation, test execution, or deployment.
 

@@ -17,7 +17,7 @@ See [this PDF file](https://webpifeed.blob.core.windows.net/webpifeed/Partners/a
 
 ::: moniker range=">= aspnetcore-2.1"
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT) and [Joe Audette](https://twitter.com/joeaudette)
+By [Rick Anderson](https://x.com/RickAndMSFT) and [Joe Audette](https://x.com/joeaudette)
 
 This tutorial shows how to build an ASP.NET Core app with email confirmation and password reset. This tutorial is **not** a beginning topic. You should be familiar with:
 

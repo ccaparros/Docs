@@ -9,7 +9,7 @@ uid: tutorials/razor-pages/page
 
 # Scaffolded Razor Pages in ASP.NET Core
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT)
+By [Rick Anderson](https://x.com/RickAndMSFT)
 
 This tutorial examines the Razor Pages created by scaffolding in the previous tutorial.
 

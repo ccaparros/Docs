@@ -11,7 +11,7 @@ msc.type: video
 ---
 [How Do I:] Integrate Defect Tracking with Testing?
 ====================
-by [Chris Menegay](https://twitter.com/CMenegay)
+by [Chris Menegay](https://x.com/CMenegay)
 
 In this video we take a look at the integration points between the Testing Framework of Visual Studio Team System and the Work Item Tracking System.
 

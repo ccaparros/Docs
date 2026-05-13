@@ -11,7 +11,7 @@ msc.type: authoredcontent
 ---
 Caching Data at Application Startup (VB)
 ====================
-by [Scott Mitchell](https://twitter.com/ScottOnWriting)
+by [Scott Mitchell](https://x.com/ScottOnWriting)
 
 [Download PDF](caching-data-at-application-startup-vb/_static/datatutorial60vb1.pdf)
 

@@ -11,7 +11,7 @@ uid: azure/devops/index
 
 [![Cover Image](./media/cover-large.png)](https://aka.ms/devopsbook)
 
-By [Cam Soper](https://twitter.com/camsoper) and [Scott Addie](https://twitter.com/scottaddie)
+By [Cam Soper](https://x.com/camsoper) and [Scott Addie](https://x.com/scottaddie)
 
 This guide is available as a [downloadable PDF e-book](https://aka.ms/devopsbook).
 

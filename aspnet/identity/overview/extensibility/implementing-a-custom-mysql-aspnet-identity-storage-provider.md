@@ -23,7 +23,7 @@ by [Raquel Soares De Almeida](https://github.com/raquelsa), [Suhas Joshi](https:
 > - Show how to use a MySQL client tool (MySQL Workbench) to create tables and manage your remote database on Azure.
 > - Show how to replace the default ASP.NET Identity storage implementation with our custom implementation on a MVC application project.
 > 
-> This tutorial was originally written by Raquel Soares De Almeida and Rick Anderson ( [@RickAndMSFT](https://twitter.com/#!/RickAndMSFT) ). The sample project was updated for Identity 2.0 by Suhas Joshi. The topic was updated for Identity 2.0 by Tom FitzMacken.
+> This tutorial was originally written by Raquel Soares De Almeida and Rick Anderson ( [@RickAndMSFT](https://x.com/#!/RickAndMSFT) ). The sample project was updated for Identity 2.0 by Suhas Joshi. The topic was updated for Identity 2.0 by Tom FitzMacken.
 
 
 ## Download completed project

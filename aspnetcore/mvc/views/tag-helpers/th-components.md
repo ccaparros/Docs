@@ -9,7 +9,7 @@ uid: mvc/views/tag-helpers/th-components
 ---
 # Tag Helper Components in ASP.NET Core
 
-By [Scott Addie](https://twitter.com/Scott_Addie) and [Fiyaz Bin Hasan](https://github.com/fiyazbinhasan)
+By [Scott Addie](https://x.com/Scott_Addie) and [Fiyaz Bin Hasan](https://github.com/fiyazbinhasan)
 
 A Tag Helper Component is a Tag Helper that allows you to conditionally modify or add HTML elements from server-side code. This feature is available in ASP.NET Core 2.0 or later.
 

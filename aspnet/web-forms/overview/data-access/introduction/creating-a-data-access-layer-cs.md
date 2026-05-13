@@ -11,7 +11,7 @@ msc.type: authoredcontent
 ---
 Creating a Data Access Layer (C#)
 ====================
-by [Scott Mitchell](https://twitter.com/ScottOnWriting)
+by [Scott Mitchell](https://x.com/ScottOnWriting)
 
 [Download PDF](creating-a-data-access-layer-cs/_static/datatutorial01cs1.pdf)
 

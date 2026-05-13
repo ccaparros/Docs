@@ -9,7 +9,7 @@ uid: client-side/using-gulp
 ---
 # Use Gulp in ASP.NET Core
 
-By [Scott Addie](https://scottaddie.com), [Shayne Boyer](https://twitter.com/spboyer), and [David Pine](https://twitter.com/davidpine7)
+By [Scott Addie](https://scottaddie.com), [Shayne Boyer](https://x.com/spboyer), and [David Pine](https://x.com/davidpine7)
 
 In a typical modern web app, the build process might:
 

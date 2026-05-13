@@ -11,7 +11,7 @@ msc.type: authoredcontent
 ---
 Hands On Lab: One ASP.NET: Integrating ASP.NET Web Forms, MVC and Web API
 ====================
-by [Web Camps Team](https://twitter.com/webcamps)
+by [Web Camps Team](https://x.com/webcamps)
 
 [Download Web Camps Training Kit](http://aka.ms/webcamps-training-kit)
 

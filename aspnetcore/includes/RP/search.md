@@ -1,6 +1,6 @@
 # Add search to an ASP.NET Core Razor Pages app
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT)
+By [Rick Anderson](https://x.com/RickAndMSFT)
 
 In this document, search capability is added to the Index page that enables searching movies by *genre* or *name*.
 

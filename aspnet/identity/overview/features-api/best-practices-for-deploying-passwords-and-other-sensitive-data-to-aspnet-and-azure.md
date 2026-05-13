@@ -11,7 +11,7 @@ msc.type: authoredcontent
 ---
 Best practices for deploying passwords and other sensitive data to ASP.NET and Azure App Service
 ====================
-by [Rick Anderson]((https://twitter.com/RickAndMSFT))
+by [Rick Anderson]((https://x.com/RickAndMSFT))
 
 > This tutorial shows how your code can securely store and access secure information. The most important point is you should never store passwords or other sensitive data in source code, and you shouldn't use production secrets in development and test mode.
 > 
@@ -120,4 +120,4 @@ For an example of a PowerShell script that creates a web app + database, sets th
 See Stefan Schackow's [Windows Azure Web Sites: How Application Strings and Connection Strings Work](https://azure.microsoft.com/blog/2013/07/17/windows-azure-web-sites-how-application-strings-and-connection-strings-work/)
 
 
-Special thanks to Barry Dorrans ( [@blowdart](https://twitter.com/blowdart) ) and Carlos Farre for reviewing.
+Special thanks to Barry Dorrans ( [@blowdart](https://x.com/blowdart) ) and Carlos Farre for reviewing.

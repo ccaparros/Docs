@@ -8,7 +8,7 @@ uid: security/data-protection/configuration/default-settings
 ---
 # Data Protection key management and lifetime in ASP.NET Core
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT)
+By [Rick Anderson](https://x.com/RickAndMSFT)
 
 ## Key management
 

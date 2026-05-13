@@ -9,7 +9,7 @@ uid: tutorials/first-mvc-app/details
 
 # Examine the Details and Delete methods of an ASP.NET Core app
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT)
+By [Rick Anderson](https://x.com/RickAndMSFT)
 
 Open the Movie controller and examine the `Details` method:
 

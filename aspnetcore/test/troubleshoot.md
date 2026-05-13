@@ -9,7 +9,7 @@ uid: test/troubleshoot
 ---
 # Troubleshoot ASP.NET Core projects
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT)
+By [Rick Anderson](https://x.com/RickAndMSFT)
 
 The following links provide troubleshooting guidance:
 

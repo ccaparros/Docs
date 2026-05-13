@@ -10,7 +10,7 @@ uid: signalr/security
 ---
 # Security considerations in ASP.NET Core SignalR
 
-By [Andrew Stanton-Nurse](https://twitter.com/anurse)
+By [Andrew Stanton-Nurse](https://x.com/anurse)
 
 This article provides information on securing SignalR.
 

@@ -11,7 +11,7 @@ msc.type: video
 ---
 Change the Visual Style of a Web Page
 ====================
-by [Advaiya](https://twitter.com/Advaiyasolns)
+by [Advaiya](https://x.com/Advaiyasolns)
 
 Part 3 gets you started with CSS and style sheets so you can make your page more beautiful.
 

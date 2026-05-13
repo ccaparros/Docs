@@ -9,7 +9,7 @@ uid: tutorials/razor-pages/validation
 ---
 # Add validation to an ASP.NET Core Razor Page
 
-By [Rick Anderson](https://twitter.com/RickAndMSFT)
+By [Rick Anderson](https://x.com/RickAndMSFT)
 
 In this section, validation logic is added to the `Movie` model. The validation rules are enforced any time a user creates or edits a movie.
 

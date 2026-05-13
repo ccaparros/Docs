@@ -11,11 +11,11 @@ msc.type: authoredcontent
 ---
 Two-factor authentication using SMS and email with ASP.NET Identity
 ====================
-by [Hao Kung](https://github.com/HaoK), [Pranav Rastogi](https://github.com/rustd), [Rick Anderson]((https://twitter.com/RickAndMSFT)), [Suhas Joshi](https://github.com/suhasj)
+by [Hao Kung](https://github.com/HaoK), [Pranav Rastogi](https://github.com/rustd), [Rick Anderson]((https://x.com/RickAndMSFT)), [Suhas Joshi](https://github.com/suhasj)
 
 > This tutorial will show you how to set up Two-factor authentication (2FA) using SMS and email.
 > 
-> This article was written by Rick Anderson ([@RickAndMSFT](https://twitter.com/#!/RickAndMSFT)), Pranav Rastogi ([@rustd](https://twitter.com/rustd)), Hao Kung, and Suhas Joshi. The NuGet sample was written primarily by Hao Kung.
+> This article was written by Rick Anderson ([@RickAndMSFT](https://x.com/#!/RickAndMSFT)), Pranav Rastogi ([@rustd](https://x.com/rustd)), Hao Kung, and Suhas Joshi. The NuGet sample was written primarily by Hao Kung.
 
 
 This topic covers the following:
